@@ -9,6 +9,7 @@ import android.text.TextUtils;
  * no token is bundled in the APK and no third-party proxy is enabled by default.
  */
 public final class YandexVotConfig {
+    // Settings are stored locally; the OAuth secret is never bundled in the APK.
     private static final String PREFS = "yavot";
     private static final String KEY_TOKEN = "oauth_token";
     private static final String KEY_LANGUAGE = "target_language";
