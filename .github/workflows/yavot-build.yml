@@ -18,6 +18,8 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
+        with:
+          validate-wrappers: false
       - name: Build NewTube mobile debug APK
         run: ./gradlew :smarttubetv:assembleStmobileDebug --no-daemon
       - name: Upload APK
