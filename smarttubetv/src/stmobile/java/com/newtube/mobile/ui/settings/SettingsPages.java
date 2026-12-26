@@ -135,7 +135,7 @@ public final class SettingsPages {
                 null, QUALITY).summary(() -> PlayerPages.qualitySummary(context)));
         rows.add(SettingsRow.page(R.drawable.ic_settings_captions, context.getString(R.string.mobile_settings_captions),
                 context.getString(R.string.mobile_settings_captions_summary), CAPTIONS));
-        rows.add(SettingsRow.page(context.getString(R.string.mobile_settings_translation),
+        rows.add(SettingsRow.page("Voice translation (Yandex VOT)",
                 () -> YandexVotSettingsPage.summary(context), YAVOT));
         rows.add(SettingsRow.page(R.drawable.ic_settings_sponsorblock, context.getString(R.string.content_block_provider),
                 null, SPONSORBLOCK).summary(() -> PlayerPages.sponsorBlockSummary(context)));
