@@ -36,7 +36,7 @@ final class YandexVotSettingsPage {
         rows.add(SettingsRow.toggle("Включить перевод", "Разрешить использование YaVoT во время воспроизведения.",
                 () -> YandexVotConfig.isEnabled(context), enabled -> YandexVotConfig.setEnabled(context, enabled))
                 .enabledWhen(() -> YandexVotConfig.hasOAuthToken(context)));
-        rows.add(SettingsRow.action("OAuth-токен", () -> YandexVotConfig.hasOAuthToken(context)
+        rows.add(SettingsRow.action(0, "OAuth-токен", () -> YandexVotConfig.hasOAuthToken(context)
                         ? "Сохранён · нажмите, чтобы изменить" : "Не задан · нажмите, чтобы добавить",
                 page -> editToken(page, context)));
         SettingsRow.Choice<String> language = SettingsRow.choice("Язык перевода");
