@@ -289,5 +289,6 @@ public final class SettingsPageFragment extends Fragment implements SettingsAdap
             mDialog.dismiss();
         }
         mDialog = dialog;
+        mDialog.show();
     }
 }
