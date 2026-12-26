@@ -51,6 +51,7 @@ public final class SettingsPages {
     public static final String BACKUP = "backup";
     public static final String ADVANCED = "advanced";
     public static final String ABOUT = "about";
+    public static final String YAVOT = "yavot";
 
     /** A built page: its title and rows. */
     public static final class Page {
@@ -99,6 +100,8 @@ public final class SettingsPages {
                 return PlayerPages.advanced(context);
             case ABOUT:
                 return about(context);
+            case YAVOT:
+                return YandexVotSettingsPage.build(context);
             case ROOT:
             default:
                 return root(context);
@@ -132,6 +135,8 @@ public final class SettingsPages {
                 null, QUALITY).summary(() -> PlayerPages.qualitySummary(context)));
         rows.add(SettingsRow.page(R.drawable.ic_settings_captions, context.getString(R.string.mobile_settings_captions),
                 context.getString(R.string.mobile_settings_captions_summary), CAPTIONS));
+        rows.add(SettingsRow.page(context.getString(R.string.mobile_settings_translation),
+                () -> YandexVotSettingsPage.summary(context), YAVOT));
         rows.add(SettingsRow.page(R.drawable.ic_settings_sponsorblock, context.getString(R.string.content_block_provider),
                 null, SPONSORBLOCK).summary(() -> PlayerPages.sponsorBlockSummary(context)));
         rows.add(SettingsRow.page(R.drawable.ic_settings_dearrow, context.getString(R.string.dearrow_provider),
