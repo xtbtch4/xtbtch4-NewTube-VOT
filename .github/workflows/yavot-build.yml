@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'smarttubetv/src/stmobile/java/com/newtube/mobile/yavot/**'
+      - 'smarttubetv/src/stmobile/java/com/newtube/mobile/ui/settings/**'
       - '.github/workflows/yavot-build.yml'
 jobs:
   build:
